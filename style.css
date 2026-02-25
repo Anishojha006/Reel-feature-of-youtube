@@ -1,0 +1,176 @@
+*{
+    padding:0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+ 
+}
+body{
+  background-color: black;
+}
+main{
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to right ,rgb(45, 41, 41),rgb(29, 26, 26));
+    overflow: hidden;
+    
+  }
+.reels{
+  height: 90vh;
+    width:21vw;
+    margin: auto;
+       overflow-y: scroll;
+  scroll-snap-type: y mandatory;
+  scroll-behavior: smooth;
+}
+.reels::-webkit-scrollbar{
+  display: none;
+}
+
+main .reels-container{
+    padding-top: 5rem;
+    height: 100%;
+    width:100%;
+     border-radius: 1rem;
+     position: relative;
+     scroll-snap-align: start;
+  scroll-snap-stop: always;
+    
+}
+.video{
+    border-radius: inherit;
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+    
+}
+.img{
+    height: 100%;
+    width: 100%;
+    
+} 
+video{
+    border-radius: inherit;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position:center;
+} 
+.bottom{
+  width: 100%;
+  position: absolute;
+  bottom: 0%;
+  padding: 20px;
+  background: linear-gradient(to top,black,transparent);
+}
+.details{
+  width: 100%;
+  display: flex;
+  justify-content:flex-start;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+}
+.profileimg{
+  height: 20px;
+  width: 20px;
+  border-radius:50%;
+  overflow: hidden;
+}
+
+.profileimg>img{
+  height: 100%;
+  width: 100%;
+  object-fit: center;
+  object-position: center;
+}
+.Name h6{
+  color: white;
+  font-size: 1rem;
+}
+.Subscribe_button button{
+  border: none;
+  border-radius: 0.6rem;
+  padding: 0.3rem;
+}
+.bottom_playbtn{
+  display: flex;
+  gap: 0.3rem;
+}
+.bottom .bottom_playbtn h4{
+  color: white;
+  font-weight: 100;
+  display: inline-block;
+  font-size: 13px;
+}
+.play_btn{
+  display: inline-block;
+  height: 20px;
+  width: 20px;
+  filter: invert(1);
+}
+.right{
+  position: absolute;
+  bottom: 15%;
+  right: 0;
+  color: white;
+}
+.icons{
+  padding:1rem;
+  display: flex;
+  justify-content:center;
+  align-items: center;
+  flex-direction: column;
+  gap: 1.5rem;
+  
+}
+.icons > div{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.2rem;
+}
+.icons > div  i{
+  font-size: 1.2rem;
+}
+.icons > div > p{
+  font-size: 0.9rem;
+}
+.like .like-icon{
+  pointer-events: none;
+}
+.like > p{
+  pointer-events: none;
+}
+.dislike-icon{
+  pointer-events: none;
+}
+
+.mute{
+    background-color: #333;
+    border-radius: 50%;
+    height: 40px;
+    width: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     position: absolute;
+    top: 15%;
+    right: 5%;
+    z-index: 1;
+     cursor:pointer;
+}
+.mute i{
+    font-size:22px;
+    pointer-events: none;
+   
+   
+}
+.mute:active{
+    scale: 0.95;
+}
